@@ -1,1 +1,1 @@
-# Kimya7.sinifoyun
+© 2026 Naun Rahimli. Bütün hüquqlar qorunur. Bu oyun yalnız şəxsi istifadə və oynamaq üçündür. Mənbə kodunun, qrafiklərin və səslərin icazəsiz kopyalanması, dəyişdirilməsi, yenidən paylaşılması və ya kommersiya məqsədilə istifadəsi qadağandır.
