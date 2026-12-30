@@ -1,0 +1,1 @@
+# Kimya7.sinifoyun
